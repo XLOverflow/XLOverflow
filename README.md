@@ -39,7 +39,6 @@ I build scalable backend systems and production-oriented LLM pipelines, with a g
 ## Selected projects
 
 - **[TinyKV](https://github.com/XLOverflow/tinykv)** — distributed key-value store on Raft (100K+ ops/sec)
-- **[super-biz-agent](https://github.com/XLOverflow/super-biz-agent)** — Go-based LLM agent with hybrid RAG retrieval and ReAct tool calling
 - **BusTub** — C++ DBMS internals (CMU 15-445)
 
 ## Latest from the blog
