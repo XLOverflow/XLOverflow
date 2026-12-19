@@ -1,47 +1,27 @@
-<h1 align="center">Xiang Li</h1>
+## Hi, I'm Xiang 👋
 
-<p align="center">
-  <b>AI Systems · LLM Agents · Distributed Systems</b><br/>
-  MS in Information Networking @ Carnegie Mellon University · BEng @ Huazhong University of Science and Technology
-</p>
+I work on backend systems and AI infrastructure. Master's student in Information Networking at Carnegie Mellon (class of 2027); before that, Information Security at HUST. Last summer I worked on control plane architecture for a distributed data platform at TikTok.
 
-<p align="center">
-  <a href="https://li-xiang.xyz"><img alt="Website" src="https://img.shields.io/badge/Website-li--xiang.xyz-24292f?style=flat-square"/></a>
-  <a href="https://blog.li-xiang.xyz"><img alt="Blog" src="https://img.shields.io/badge/Blog-blog.li--xiang.xyz-24292f?style=flat-square"/></a>
-  <a href="https://linkedin.com/in/xiangli8"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-xiangli8-0a66c2?style=flat-square"/></a>
-  <a href="mailto:lixiang8@cmu.edu"><img alt="Email" src="https://img.shields.io/badge/Email-lixiang8%40cmu.edu-57606a?style=flat-square"/></a>
-</p>
+These days: LLM systems, GPU programming, and multimodal RL.
 
-I build scalable backend systems and production-oriented LLM pipelines, with a growing focus on AI infrastructure and agent systems.
+[Website](https://li-xiang.xyz) · [Blog](https://blog.li-xiang.xyz) · [LinkedIn](https://linkedin.com/in/xiangli8) · [Email](mailto:lixiang8@cmu.edu)
 
-## What I'm coding this week
+### Projects
 
-<p align="center">
-  <a href="https://blog.li-xiang.xyz">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/coding-stats-dark.svg"/>
-      <img alt="Coding stats for the past 7 days: time, languages, agents and editors" src="assets/coding-stats-light.svg" width="840"/>
-    </picture>
-  </a>
-</p>
+- **[TinyKV](https://github.com/XLOverflow/tinykv)**: distributed key-value store on Multi-Raft, with snapshots, region split and MVCC transactions. 100K+ ops/sec. [Write-up](https://blog.li-xiang.xyz/2026/02/09/Blog/TinyKV-A-Raft-Based-KV-Storage-System/)
+- **[UniRL](https://github.com/Tencent-Hunyuan/UniRL)**: contributor to Tencent Hunyuan's RL framework for unified multimodal models, mostly FlowGRPO recipes for NVIDIA Cosmos3 and rollout fixes. [Merged PRs](https://github.com/Tencent-Hunyuan/UniRL/pulls?q=is%3Apr+author%3AXLOverflow+is%3Amerged)
+- **BusTub**: buffer pool manager and concurrent B+ tree for a disk-based DBMS (CMU 15-645). Code is private under course policy. [Notes](https://blog.li-xiang.xyz/categories/CMU-15-645-Database-Systems/)
 
-<sub>Self-hosted and refreshed every few hours: editor plugins report to my own <a href="https://github.com/muety/wakapi">Wakapi</a> on a Mac mini, a small API renders the card.</sub>
+### This week
 
-## Current interests
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/coding-stats-dark.svg"/>
+  <img alt="Coding stats for the past 7 days" src="assets/coding-stats-light.svg" width="840"/>
+</picture>
 
-<table>
-  <tr><td><b>LLM agents</b></td><td>Tool calling · RAG systems · multi-step reasoning</td></tr>
-  <tr><td><b>AI infrastructure</b></td><td>LLM systems · ML systems</td></tr>
-  <tr><td><b>Distributed systems</b></td><td>Raft · consistency · fault tolerance</td></tr>
-  <tr><td><b>System foundations</b></td><td>Database internals · storage engines</td></tr>
-</table>
+<sub>From my self-hosted <a href="https://github.com/muety/wakapi">Wakapi</a> on a Mac mini, refreshed every few hours.</sub>
 
-## Selected projects
-
-- **[TinyKV](https://github.com/XLOverflow/tinykv)** — distributed key-value store on Raft (100K+ ops/sec)
-- **BusTub** — C++ DBMS internals (CMU 15-445)
-
-## Latest from the blog
+### Latest writing
 
 <!-- BLOG-POSTS:START -->
 - [(Repost) Once You Strip Away the Role-Play, What Problem Does Multi-Agent Actually Solve?](https://blog.li-xiang.xyz/2026/12/18/AI-Agent/Multi-Agent-Without-Role-Play/) <sub>2026-12-18</sub>
@@ -51,4 +31,4 @@ I build scalable backend systems and production-oriented LLM pipelines, with a g
 - [11-711 Advanced NLP: Parallelism and Scaling](https://blog.li-xiang.xyz/2026/04/07/11711-Advanced-NLP/11711-Advanced-NLP-Parallelism-Scaling/) <sub>2026-04-07</sub>
 <!-- BLOG-POSTS:END -->
 
-<sub>More at <a href="https://blog.li-xiang.xyz">xloverflow.github.io</a> · 中文版在 <a href="https://blog.li-xiang.xyz/zh/">/zh/</a></sub>
+<sub>More on <a href="https://blog.li-xiang.xyz">the blog</a> · 中文版在 <a href="https://blog.li-xiang.xyz/zh/">/zh/</a></sub>
