@@ -23,11 +23,11 @@
 ### Latest writing
 
 <!-- BLOG-POSTS:START -->
+- [CS336 Language Modeling: Parallelism (Lectures 7–8)](https://blog.li-xiang.xyz/2027/01/01/CS336/CS336-Lec7-8-Parallelism/) <sub>2027-01-01</sub>
 - [2026 Year in Review](https://blog.li-xiang.xyz/2026/12/31/Personal/2026%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93/) <sub>2026-12-31</sub>
 - [(Repost) Once You Strip Away the Role-Play, What Problem Does Multi-Agent Actually Solve?](https://blog.li-xiang.xyz/2026/12/18/AI-Agent/Multi-Agent-Without-Role-Play/) <sub>2026-12-18</sub>
 - [CS336 Language Modeling: Kernels and Triton (Lecture 6)](https://blog.li-xiang.xyz/2026/12/06/CS336/CS336-Lec6-Kernels-Triton/) <sub>2026-12-06</sub>
 - [How Diffusion Models Do Reinforcement Learning: From the Cosmos3 Dual Tower to One Round of FlowGRPO](https://blog.li-xiang.xyz/2026/11/17/Deep-Learning/Diffusion-RL-From-Dual-Tower-To-FlowGRPO/) <sub>2026-11-17</sub>
-- [CS336 Language Modeling: GPUs (Lecture 5)](https://blog.li-xiang.xyz/2026/11/16/CS336/CS336-Lec5-GPUs/) <sub>2026-11-16</sub>
 <!-- BLOG-POSTS:END -->
 
 <sub>More on <a href="https://blog.li-xiang.xyz">the blog</a> · 中文版在 <a href="https://blog.li-xiang.xyz/zh/">/zh/</a></sub>
